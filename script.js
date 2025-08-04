@@ -102,3 +102,8 @@ function responder(respuesta) {
   document.getElementById('puntaje').textContent = "Puntaje: " + puntaje;
 }
 
+function cerrarJuego() {
+  document.getElementById('juego').classList.add('hidden');
+  document.getElementById('informacion').classList.remove('hidden');
+}
+
